@@ -1,0 +1,33 @@
+{
+	"$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+	"name": "sh.blacksmith/mcp",
+	"title": "Blacksmith",
+	"description": "CI jobs, logs, tests and usage on Blacksmith runners, plus Proof and [code]smith sessions.",
+	"version": "1.0.0",
+	"websiteUrl": "https://docs.blacksmith.sh/blacksmith-mcp/overview",
+	"icons": [
+		{
+			"src": "https://www.blacksmith.sh/brand/blacksmith-icon.svg",
+			"mimeType": "image/svg+xml",
+			"sizes": ["any"]
+		},
+		{
+			"src": "https://www.blacksmith.sh/brand/blacksmith-icon-48.png",
+			"mimeType": "image/png",
+			"sizes": ["48x48"]
+		},
+		{
+			"src": "https://www.blacksmith.sh/brand/blacksmith-icon-256.png",
+			"mimeType": "image/png",
+			"sizes": ["256x256"]
+		},
+		{
+			"src": "https://www.blacksmith.sh/brand/blacksmith-icon-512.png",
+			"mimeType": "image/png",
+			"sizes": ["512x512"]
+		}
+	],
+	"remotes": [
+		{ "type": "streamable-http", "url": "https://mcp.blacksmith.sh/mcp" }
+	]
+}

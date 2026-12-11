@@ -1,0 +1,11 @@
+{
+  "name": "blacksmith",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to Blacksmith over MCP. Run Proof on PRs, debug CI jobs and logs, and check caches and usage.",
+  "mcpServers": {
+    "blacksmith": {
+      "httpUrl": "https://mcp.blacksmith.sh/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

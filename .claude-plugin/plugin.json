@@ -1,0 +1,20 @@
+{
+  "name": "blacksmith",
+  "displayName": "Blacksmith",
+  "version": "1.0.0",
+  "description": "Connect Claude to Blacksmith over MCP. Run Proof on PRs, debug CI jobs and logs, and check caches and usage.",
+  "author": {
+    "name": "Blacksmith",
+    "email": "support@blacksmith.sh",
+    "url": "https://www.blacksmith.sh"
+  },
+  "homepage": "https://docs.blacksmith.sh/blacksmith-mcp/overview",
+  "repository": "https://github.com/useblacksmith/blacksmith-mcp",
+  "license": "MIT",
+  "keywords": ["blacksmith", "ci", "github-actions", "proof", "mcp", "codesmith"],
+  "icon": "./assets/logo-512.png",
+  "documentationUrl": "https://docs.blacksmith.sh/blacksmith-mcp/overview",
+  "supportUrl": "https://app.blacksmith.sh/?support=open",
+  "privacyPolicyUrl": "https://docs.blacksmith.sh/about/privacy-policy",
+  "termsOfServiceUrl": "https://docs.blacksmith.sh/about/terms-of-service"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "blacksmith",
+  "version": "1.0.0",
+  "description": "Connect Codex to Blacksmith over MCP. Run Proof on PRs, debug CI jobs and logs, and check caches and usage.",
+  "author": {
+    "name": "Blacksmith",
+    "email": "support@blacksmith.sh",
+    "url": "https://www.blacksmith.sh"
+  },
+  "homepage": "https://docs.blacksmith.sh/blacksmith-mcp/overview",
+  "repository": "https://github.com/useblacksmith/blacksmith-mcp",
+  "license": "MIT",
+  "keywords": ["blacksmith", "ci", "github-actions", "proof", "mcp", "codesmith"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Blacksmith",
+    "shortDescription": "Proof, CI logs and usage",
+    "longDescription": "Blacksmith runs GitHub Actions jobs on fast runners and builds Proof and [code]smith. This plugin connects Codex to your Blacksmith organization over MCP. Run Proof on a pull request and read its findings. Find out why a CI job failed from its steps, logs, test results and resource use, compare it with the last passing run, and spot slow or flaky tests. Check Actions usage, spend limits, caches and sticky disks, and get runner right-sizing recommendations. Hand a task to [code]smith, which works in its own sandbox and usually opens a pull request. You sign in with GitHub and choose Read only or Read and write; write tools (Proof, [code]smith sessions, cache deletion) appear only with Read and write. Each connection covers one organization and only the repositories you can access. Requires a GitHub organization with the Blacksmith GitHub App installed.",
+    "developerName": "Blacksmith",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Run Proof on pull requests",
+      "Debug CI jobs, logs and tests",
+      "Check usage, caches and spend limits",
+      "Hand coding tasks to [code]smith"
+    ],
+    "websiteURL": "https://docs.blacksmith.sh/blacksmith-mcp/overview",
+    "supportURL": "https://app.blacksmith.sh/?support=open",
+    "privacyPolicyURL": "https://docs.blacksmith.sh/about/privacy-policy",
+    "termsOfServiceURL": "https://docs.blacksmith.sh/about/terms-of-service",
+    "defaultPrompt": [
+      "Why did the tests fail on my latest pull request?",
+      "Run Proof on this pull request and tell me when it's done.",
+      "Our Actions spend went up last week. What changed?"
+    ],
+    "brandColor": "#393C00",
+    "brandColorDark": "#F0FB29",
+    "composerIcon": "./assets/logo-256.png",
+    "logo": "./assets/logo-512.png"
+  }
+}
